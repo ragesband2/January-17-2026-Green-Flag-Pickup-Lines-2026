@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Flag Pickup Lines 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #fff;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .voice-selector {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .voice-selector button {
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            margin: 0 10px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+        
+        .voice-selector button:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+        
+        .voice-selector button.active {
+            background: rgba(76, 175, 80, 0.7);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .pickup-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 15px;
+        }
+        
+        .pickup-row {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .pickup-row:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        .pickup-image {
+            width: 80px;
+            height: 80px;
+            padding: 10px;
+            animation: hueGlow 4s infinite alternate ease-in-out;
+        }
+        
+        @keyframes hueGlow {
+            0% {
+                filter: hue-rotate(0deg) saturate(1) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+            }
+            50% {
+                filter: hue-rotate(180deg) saturate(1.5) drop-shadow(0 0 10px rgba(255, 100, 255, 0.7));
+            }
+            100% {
+                filter: hue-rotate(360deg) saturate(2) drop-shadow(0 0 15px rgba(100, 255, 255, 0.9));
+            }
+        }
+        
+        .pickup-question, .pickup-answer {
+            padding: 15px;
+            font-size: 1.1rem;
+        }
+        
+        .pickup-question {
+            font-weight: bold;
+            color: #ffeb3b;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+        
+        .pickup-answer {
+            color: #4caf50;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+        
+        .playing {
+            animation: pulse 0.5s infinite alternate;
+        }
+        
+        @keyframes pulse {
+            from {
+                transform: scale(1);
+            }
+            to {
+                transform: scale(1.05);
+            }
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+        }
+        
+        .instructions {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Green Flag Pickup Lines 2026</h1>
+        <p>I-click ang mga linya upang marinig ang boses!</p>
+    </header>
+    
+    <div class="container">
+        <div class="instructions">
+            <p>Pumili ng boses: <span id="currentVoice">Babae</span></p>
+        </div>
+        
+        <div class="voice-selector">
+            <button id="femaleVoice" class="active">Boses ng Babae</button>
+            <button id="maleVoice">Boses ng Lalaki</button>
+        </div>
+        
+        <table class="pickup-table">
+            <tr class="pickup-row" data-text="Mahal kita? Mahal ko sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love1/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Mahal kita?</td>
+                <td class="pickup-answer">Mahal ko sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Concubinage ka ba? Concubinage na kami">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love2/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Concubinage ka ba?</td>
+                <td class="pickup-answer">Concubinage na kami</td>
+            </tr>
+            <tr class="pickup-row" data-text="Third party ka ba? Akin akin">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love3/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Third party ka ba?</td>
+                <td class="pickup-answer">Akin akin</td>
+            </tr>
+            <tr class="pickup-row" data-text="Third wheel ka ba? 3 ikot jowa">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love4/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Third wheel ka ba?</td>
+                <td class="pickup-answer">3 ikot jowa</td>
+            </tr>
+            <tr class="pickup-row" data-text="Rebound ka ba? Iwan si ex focus sa bago">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love5/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Rebound ka ba?</td>
+                <td class="pickup-answer">Iwan si ex focus sa bago</td>
+            </tr>
+            <tr class="pickup-row" data-text="Kasal ka ba? Edi pakasalan ko sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love6/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Kasal ka ba?</td>
+                <td class="pickup-answer">Edi pakasalan ko sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Imbitado ba? Lahat sila imbitado">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love7/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Imbitado ba?</td>
+                <td class="pickup-answer">Lahat sila imbitado</td>
+            </tr>
+            <tr class="pickup-row" data-text="Polygamy ka ba? Lahat sila akin">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love8/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Polygamy ka ba?</td>
+                <td class="pickup-answer">Lahat sila akin</td>
+            </tr>
+            <tr class="pickup-row" data-text="Akin ka ba? Akin silang lahat">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love9/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Akin ka ba?</td>
+                <td class="pickup-answer">Akin silang lahat</td>
+            </tr>
+            <tr class="pickup-row" data-text="Kaibigan ka ba? Mahal ko sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love10/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Kaibigan ka ba?</td>
+                <td class="pickup-answer">Mahal ko sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Maraming karelasyon? Maraming syota">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love11/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Maraming karelasyon?</td>
+                <td class="pickup-answer">Maraming syota</td>
+            </tr>
+            <tr class="pickup-row" data-text="Maraming kalaguyo? Maraming jowa">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love12/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Maraming kalaguyo?</td>
+                <td class="pickup-answer">Maraming jowa</td>
+            </tr>
+            <tr class="pickup-row" data-text="Kasintahan ka ba? Kasal sila sa puso">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love13/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Kasintahan ka ba?</td>
+                <td class="pickup-answer">Kasal sila sa puso</td>
+            </tr>
+            <tr class="pickup-row" data-text="Jowa ka ba? Jowain sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love14/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Jowa ka ba?</td>
+                <td class="pickup-answer">Jowain sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Open ka ba? Lahat sila open">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love15/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Open ka ba?</td>
+                <td class="pickup-answer">Lahat sila open</td>
+            </tr>
+            <tr class="pickup-row" data-text="Consent ka ba? Lahat sila consent">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love16/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Consent ka ba?</td>
+                <td class="pickup-answer">Lahat sila consent</td>
+            </tr>
+            <tr class="pickup-row" data-text="Sabit ka ba? Lahat sila walang sabit">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love17/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Sabit ka ba?</td>
+                <td class="pickup-answer">Lahat sila walang sabit</td>
+            </tr>
+            <tr class="pickup-row" data-text="Gayuma ka ba? Mahal ko sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love18/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Gayuma ka ba?</td>
+                <td class="pickup-answer">Mahal ko sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Party ka ba? Maraming party">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love19/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Party ka ba?</td>
+                <td class="pickup-answer">Maraming party</td>
+            </tr>
+            <tr class="pickup-row" data-text="Chixs ka ba? Maraming chixs">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love20/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Chixs ka ba?</td>
+                <td class="pickup-answer">Maraming chixs</td>
+            </tr>
+            <tr class="pickup-row" data-text="Girlfriends ka ba? Maraming girlfriends">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love21/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Girlfriends ka ba?</td>
+                <td class="pickup-answer">Maraming girlfriends</td>
+            </tr>
+            <tr class="pickup-row" data-text="Gusto ka ba? Gusto ko sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love22/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Gusto ka ba?</td>
+                <td class="pickup-answer">Gusto ko sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Sila may gusto sakin? Ligawin nila ako">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love23/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Sila may gusto sakin?</td>
+                <td class="pickup-answer">Ligawin nila ako</td>
+            </tr>
+            <tr class="pickup-row" data-text="Nightmare ka ba? Paggising marami ng jowa">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love24/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Nightmare ka ba?</td>
+                <td class="pickup-answer">Paggising marami ng jowa</td>
+            </tr>
+            <tr class="pickup-row" data-text="Selos wala na? Mahal ko sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love25/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Selos wala na?</td>
+                <td class="pickup-answer">Mahal ko sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Hindi manloloko? Hindi sila manloloko">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love26/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Hindi manloloko?</td>
+                <td class="pickup-answer">Hindi sila manloloko</td>
+            </tr>
+            <tr class="pickup-row" data-text="Loyal ka ba? Loyal sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love27/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Loyal ka ba?</td>
+                <td class="pickup-answer">Loyal sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Faithful ka ba? Faithful sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love28/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Faithful ka ba?</td>
+                <td class="pickup-answer">Faithful sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Tiwala lang? Tiwala sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love29/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Tiwala lang?</td>
+                <td class="pickup-answer">Tiwala sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Naghintay ka ba? Naghintay sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love30/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Naghintay ka ba?</td>
+                <td class="pickup-answer">Naghintay sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Nagmadali ka ba? Nagmadali sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love31/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Nagmadali ka ba?</td>
+                <td class="pickup-answer">Nagmadali sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="GC ka ba? GC sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love32/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">GC ka ba?</td>
+                <td class="pickup-answer">GC sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Share ka ba? Share sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love33/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Share ka ba?</td>
+                <td class="pickup-answer">Share sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Misis ka ba? Misis sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love34/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Misis ka ba?</td>
+                <td class="pickup-answer">Misis sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Hindi nawawala? Hindi sila nawawala">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love35/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Hindi nawawala?</td>
+                <td class="pickup-answer">Hindi sila nawawala</td>
+            </tr>
+            <tr class="pickup-row" data-text="Party ka ba? Party sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love36/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Party ka ba?</td>
+                <td class="pickup-answer">Party sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Kabit ka ba? Mangangabit na kami">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love37/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Kabit ka ba?</td>
+                <td class="pickup-answer">Mangangabit na kami</td>
+            </tr>
+            <tr class="pickup-row" data-text="Masaya ka ba? Masaya sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love38/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Masaya ka ba?</td>
+                <td class="pickup-answer">Masaya sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Pake ka ba? May pake sila sayo">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love39/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Pake ka ba?</td>
+                <td class="pickup-answer">May pake sila sayo</td>
+            </tr>
+            <tr class="pickup-row" data-text="Healthy ka ba? Healthy sila sayo">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love40/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Healthy ka ba?</td>
+                <td class="pickup-answer">Healthy sila sayo</td>
+            </tr>
+            <tr class="pickup-row" data-text="Mahal mo utak ko? Mahal nila utak ko">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love41/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Mahal mo utak ko?</td>
+                <td class="pickup-answer">Mahal nila utak ko</td>
+            </tr>
+            <tr class="pickup-row" data-text="Balikan ka ba? Babalik sila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love42/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Balikan ka ba?</td>
+                <td class="pickup-answer">Babalik sila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Hindi makamove on? Hindi sila makakamove on sayo">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love43/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Hindi makamove on?</td>
+                <td class="pickup-answer">Hindi sila makakamove on sayo</td>
+            </tr>
+            <tr class="pickup-row" data-text="Patay ka ba? Patay na patay sila sayo">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love44/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Patay ka ba?</td>
+                <td class="pickup-answer">Patay na patay sila sayo</td>
+            </tr>
+            <tr class="pickup-row" data-text="First love ka ba? First love ka nila">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love45/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">First love ka ba?</td>
+                <td class="pickup-answer">First love ka nila</td>
+            </tr>
+            <tr class="pickup-row" data-text="Bisto ka na pala e? Kung magtago ka lahat sila sayo">
+                <td class="pickup-image"><img src="https://picsum.photos/seed/love46/80/80.jpg" alt="Love" class="pickup-image"></td>
+                <td class="pickup-question">Bisto ka na pala e?</td>
+                <td class="pickup-answer">Kung magtago ka lahat sila sayo</td>
+            </tr>
+        </table>
+    </div>
+    
+    <footer>
+        <p>© 2026 Green Flag Pickup Lines. All rights reserved.</p>
+    </footer>
+    
+    <script>
+        // Initialize variables
+        let currentVoiceType = 'female';
+        let speechSynthesis = window.speechSynthesis;
+        let voices = [];
+        
+        // Get available voices
+        function populateVoiceList() {
+            voices = speechSynthesis.getVoices();
+        }
+        
+        populateVoiceList();
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = populateVoiceList;
+        }
+        
+        // Function to speak text
+        function speakText(text) {
+            // Cancel any ongoing speech
+            speechSynthesis.cancel();
+            
+            // Create a new speech utterance
+            const utterance = new SpeechSynthesisUtterance(text);
+            
+            // Set language to Filipino
+            utterance.lang = 'fil-PH';
+            
+            // Set voice based on current selection
+            if (currentVoiceType === 'female') {
+                // Try to find a female voice
+                const femaleVoice = voices.find(voice => 
+                    voice.name.includes('female') || 
+                    voice.name.includes('woman') || 
+                    voice.name.includes('Zira') ||
+                    voice.name.includes('Samantha')
+                );
+                if (femaleVoice) utterance.voice = femaleVoice;
+            } else {
+                // Try to find a male voice
+                const maleVoice = voices.find(voice => 
+                    voice.name.includes('male') || 
+                    voice.name.includes('man') || 
+                    voice.name.includes('David') ||
+                    voice.name.includes('Mark')
+                );
+                if (maleVoice) utterance.voice = maleVoice;
+            }
+            
+            // Speak the text
+            speechSynthesis.speak(utterance);
+        }
+        
+        // Add click event to each pickup line row
+        document.querySelectorAll('.pickup-row').forEach(row => {
+            row.addEventListener('click', function() {
+                // Get the text to speak
+                const textToSpeak = this.getAttribute('data-text');
+                
+                // Add playing animation
+                this.classList.add('playing');
+                
+                // Speak the text
+                speakText(textToSpeak);
+                
+                // Remove playing animation after speech ends
+                setTimeout(() => {
+                    this.classList.remove('playing');
+                }, 3000);
+            });
+        });
+        
+        // Voice selector buttons
+        document.getElementById('femaleVoice').addEventListener('click', function() {
+            currentVoiceType = 'female';
+            document.getElementById('currentVoice').textContent = 'Babae';
+            this.classList.add('active');
+            document.getElementById('maleVoice').classList.remove('active');
+        });
+        
+        document.getElementById('maleVoice').addEventListener('click', function() {
+            currentVoiceType = 'male';
+            document.getElementById('currentVoice').textContent = 'Lalaki';
+            this.classList.add('active');
+            document.getElementById('femaleVoice').classList.remove('active');
+        });
+    </script>
+</body>
+</html>
